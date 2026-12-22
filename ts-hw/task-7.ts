@@ -8,9 +8,15 @@
     b) Створити тип ProductWithoutDescription за допомогою Omit, який містить всі ключі, крім description.
 */
 
+export {};
+
 interface Product {
     id: number;
     title: string;
     price: number;
     description: string;
 }
+
+type ProductPreview = Pick<Product, "title" | "price">;
+
+type ProductWithoutDescription = Omit<Product, "description">;
